@@ -1,6 +1,6 @@
 {
-  "servidorTimestamp": 1796135891779,
-  "total": 59,
+  "servidorTimestamp": 1796136733874,
+  "total": 60,
   "actualizado_por": "Celular Brigadista (Zero-Laptop Cloud Sync)",
   "registros": [
     {
@@ -6174,6 +6174,101 @@
           "demanda_prioritaria": "basura",
           "demanda_detalle": "",
           "simpatizante": true
+        }
+      }
+    },
+    {
+      "folio": "NOT-MX4TFNRV",
+      "tipo": "ALERTA_TERRITORIAL",
+      "timestamp": 1796136731558,
+      "fecha_legible": "1/12/2026, 8:52:11 a.m.",
+      "brigadista": "Brigadista Campo",
+      "colonia": "Apatzingán",
+      "seccion": "058",
+      "coordenadas": "",
+      "maps_url": "",
+      "datos": {
+        "id": "NOT-MX4TFNRV",
+        "destino": "@ALL",
+        "tipo": "informativa",
+        "titulo": "Vamos",
+        "mensaje": "Vamos 💪 con todo",
+        "remitente": "Hugo Molina (Regidor / Candidato) · Coordinación",
+        "fecha_hora": "2026-12-01T14:52:11.419Z"
+      },
+      "copias": {
+        "hugo": {
+          "destinatario": "HUGO-01",
+          "rol": "candidato",
+          "titulo": "Resumen Político y Demanda Ciudadana",
+          "folio": "NOT-MX4TFNRV",
+          "ciudadano": "Ciudadano",
+          "whatsapp": "",
+          "colonia": "Apatzingán",
+          "seccion": "058",
+          "intencion_voto": "indeciso",
+          "conoce_a_hugo": "Sí",
+          "calificacion": "Buena",
+          "demanda_prioritaria": "Atención General",
+          "demanda_detalle": "",
+          "compromiso_apoyo": "No especificado",
+          "simpatizante": false
+        },
+        "sergio": {
+          "destinatario": "SERGIO-01",
+          "rol": "estratega",
+          "titulo": "Inteligencia Territorial y Scoring Seccional",
+          "folio": "NOT-MX4TFNRV",
+          "seccion": "058",
+          "colonia": "Apatzingán",
+          "coordenadas": "",
+          "lat": null,
+          "lng": null,
+          "maps_url": "",
+          "intencion_voto": "indeciso",
+          "demanda_prioritaria": "Atención General",
+          "demanda_detalle": "",
+          "scoring_persuasion": 60,
+          "semaforo_color": "AMARILLO",
+          "tiempo_captura_segundos": 45
+        },
+        "anuar": {
+          "destinatario": "ANDRES-01",
+          "rol": "admin_system",
+          "titulo": "Auditoría Criptográfica y Respaldo de Integridad",
+          "folio": "NOT-MX4TFNRV",
+          "brigadista_id": "BRIG-DEFAULT",
+          "device_id": "DEV-UNK",
+          "hash_integridad": "SHA-VHHLLRPQ",
+          "tamano_bytes": 209,
+          "demanda_prioritaria": "Atención General",
+          "demanda_detalle": "",
+          "registro_completo": {
+            "id": "NOT-MX4TFNRV",
+            "destino": "@ALL",
+            "tipo": "informativa",
+            "titulo": "Vamos",
+            "mensaje": "Vamos 💪 con todo",
+            "remitente": "Hugo Molina (Regidor / Candidato) · Coordinación",
+            "fecha_hora": "2026-12-01T14:52:11.419Z"
+          }
+        },
+        "karen": {
+          "destinatario": "KAREN-01",
+          "rol": "coordinador_territorial",
+          "titulo": "Coordinación Territorial y Control de Brigadas",
+          "folio": "NOT-MX4TFNRV",
+          "brigadista": "Brigadista Campo",
+          "seccion": "058",
+          "colonia": "Apatzingán",
+          "coordenadas": "",
+          "maps_url": "",
+          "ciudadano": "Ciudadano",
+          "whatsapp": "",
+          "intencion_voto": "indeciso",
+          "demanda_prioritaria": "Atención General",
+          "demanda_detalle": "",
+          "simpatizante": false
         }
       }
     }
